@@ -43,3 +43,10 @@ stays yours.
 ## License
 
 GPL-3.0-or-later — see [LICENSE](LICENSE).
+
+## Changelog
+
+- **0.3.1**: fix: layout fits under the top bar
+- **0.3.0**: Song screen on the transport bar
+- **0.2.0**: maintenance
+- **0.1.0**: first version
